@@ -114,4 +114,3 @@ Here we use our Python backend server and the trained Yolov8 model to make predi
 ![WhatsApp Image 2024-10-03 at 8 40 03 PM (1)](https://github.com/user-attachments/assets/11b08a17-2182-46bb-bf3b-52ee3d002fc5)
 
 ### Garden Screen
-![WhatsApp Image 2024-10-03 at 8 40 03 PM (2)](https://github.com/user-attachments/assets/b2d19913-1c37-4fe4-b89c-10615fd91832)
